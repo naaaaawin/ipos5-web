@@ -1,0 +1,1 @@
+{"name":"ipos5-api","version":"1.0.0","private":true,"type":"module","scripts":{"start":"node local.js","dev":"node --watch local.js"},"dependencies":{"cors":"^2.8.5","dotenv":"^16.4.7","express":"^4.21.2","mysql2":"^3.12.0"}}
